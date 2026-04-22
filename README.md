@@ -2,7 +2,7 @@
 
 An MCP server for exploring biochemical synthesis reachability. Starting from a seed set of metabolites, it computes which compounds can be synthesized shell by shell — where each shell represents one additional reaction step from the previous frontier.
 
-Built on the reaction and chemical databases from BioE 134/234.
+Built on the reaction and chemical databases from ``artifacts/BioE134_234_L2_Synthesis.ipynb`` from <jcanderson@berkeley.edu>
 
 ## How it works
 
